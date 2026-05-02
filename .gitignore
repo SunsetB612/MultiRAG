@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+
+# Environment & secrets
+.env
+
+# Data indices (large binaries, rebuild with `python main.py index`)
+data/*/indices/
+data/*/faiss.index
+data/*/bm25.pkl
+data/*/embeddings.npy
+data/*/*.jsonl
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# Gradio
+gradio_cached_examples/
